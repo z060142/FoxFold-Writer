@@ -1,0 +1,154 @@
+{
+  "app": {
+    "title": "FoxFold Writer",
+    "tagline": "結構優先的長篇寫作工具"
+  },
+  "nav": {
+    "setup": "素材整理",
+    "write": "寫作",
+    "settings": "設定",
+    "language": "語言"
+  },
+  "setup": {
+    "rawInputLabel": "原始素材",
+    "rawInputPlaceholder": "把碎片、想法、片段、人物草稿貼到這裡⋯⋯",
+    "actions": {
+      "title": "AI 動作（獨立勾選）",
+      "complete": "補完 / 擴寫",
+      "completeDesc": "在現有條目上加內容；產生 append / branch 提案。",
+      "rewrite": "改寫 / 整理用詞",
+      "rewriteDesc": "對已選定的條目產生 merge 提案，由你決定是否採用。",
+      "split": "切分為條目",
+      "splitDesc": "把原始素材切為多個條目；產生 create 提案。",
+      "links": "只生成關聯",
+      "linksDesc": "不修改文字，只標出條目之間的關係建議。",
+      "generate": "產生提案"
+    },
+    "targetLabel": "目標條目（補完 / 改寫 / 衝突檢查時使用）",
+    "noTarget": "未選定",
+    "tabs": {
+      "empty": "尚未開啟任何條目。在素材區產生提案後接受，或從查詢列表打開條目。",
+      "newEntry": "+ 新條目",
+      "save": "儲存",
+      "delete": "刪除",
+      "close": "關閉"
+    },
+    "fields": {
+      "title": "標題",
+      "type": "類型",
+      "body": "內容",
+      "tags": "標籤（逗號分隔）",
+      "status": "狀態",
+      "notes": "備註"
+    },
+    "proposals": {
+      "title": "待審提案",
+      "empty": "目前沒有待審提案。",
+      "preview": "預覽",
+      "accept": "採用",
+      "reject": "拒絕",
+      "rationale": "AI 理由",
+      "before": "原內容",
+      "after": "提案內容"
+    }
+  },
+  "write": {
+    "chaptersTitle": "章節 / 場景",
+    "addChapter": "+ 新章",
+    "addScene": "+ 新場景",
+    "noNode": "請從左側選擇章節或場景開始寫作。",
+    "wordCount": "{{cjk}} 字 · {{words}} words",
+    "savedAt": "已儲存於 {{time}}",
+    "saving": "儲存中⋯⋯",
+    "rightPanel": {
+      "title": "狀態地圖",
+      "switchTo": "切換地圖",
+      "material": "材料強度",
+      "work": "全書狀態",
+      "chapter": "章節狀態",
+      "relatedEntries": "相關條目",
+      "noRelated": "（此節點尚無關聯條目）"
+    }
+  },
+  "query": {
+    "title": "查詢",
+    "placeholder": "輸入問題或關鍵字⋯⋯",
+    "scope": "範圍",
+    "scopes": {
+      "all": "全部",
+      "entries": "條目",
+      "nodes": "章節 / 節點",
+      "drafts": "草稿"
+    },
+    "search": "檢索",
+    "results": "結果",
+    "noResults": "沒有找到符合的內容。",
+    "selected": "已選 {{n}} 項",
+    "actions": {
+      "open": "打開條目",
+      "pin": "釘選",
+      "unpin": "取消釘選",
+      "addToContext": "加入寫作上下文",
+      "markIssue": "標為待解決",
+      "summarize": "AI 摘要選取項"
+    },
+    "summaryTitle": "摘要結果",
+    "summaryRunning": "AI 摘要中⋯⋯"
+  },
+  "settings": {
+    "title": "設定",
+    "language": "介面語言",
+    "ai": {
+      "title": "AI 提供者（OpenAI 相容）",
+      "baseURL": "API Base URL",
+      "baseURLHint": "OpenAI 預設：https://api.openai.com/v1。OpenRouter：https://openrouter.ai/api/v1。Ollama：http://localhost:11434/v1",
+      "apiKey": "API Key",
+      "apiKeyHint": "存於本機 IndexedDB，不會上傳。Ollama 可留空或填 'ollama'。",
+      "model": "模型名稱",
+      "modelHint": "例：gpt-4o-mini、claude-3-5-sonnet-20241022（OpenRouter 路由）、llama3.1（Ollama）"
+    },
+    "danger": "危險區",
+    "reseed": "重新載入示範資料（會清空現有資料）",
+    "save": "儲存",
+    "cancel": "取消"
+  },
+  "status": {
+    "empty": "未開始",
+    "planned": "已規劃",
+    "in_progress": "進行中",
+    "stable": "穩定",
+    "needs_attention": "待處理"
+  },
+  "entryType": {
+    "character": "角色",
+    "event": "事件",
+    "location": "場所",
+    "setting": "設定/規則",
+    "theme": "主題",
+    "scene_fragment": "場景片段",
+    "unresolved_issue": "待解決問題"
+  },
+  "proposal": {
+    "kind": {
+      "append": "補加",
+      "merge": "合併",
+      "branch": "分枝為新條目",
+      "conflict": "標記衝突",
+      "create": "建立新條目"
+    }
+  },
+  "common": {
+    "save": "儲存",
+    "cancel": "取消",
+    "close": "關閉",
+    "delete": "刪除",
+    "confirm": "確定",
+    "loading": "載入中⋯⋯",
+    "error": "錯誤"
+  },
+  "errors": {
+    "noApiKey": "尚未設定 AI API Key。請先到「設定」填入。",
+    "aiFailed": "AI 呼叫失敗：{{message}}",
+    "parseFailed": "AI 回傳格式無法解析。"
+  }
+}

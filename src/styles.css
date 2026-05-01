@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  html, body, #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-neutral-950 text-neutral-100 antialiased;
+    font-feature-settings: "kern", "liga";
+  }
+  /* CJK reading typography for editor body */
+  .prose-cjk {
+    line-height: 1.9;
+    letter-spacing: 0.02em;
+    word-break: break-word;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-md px-3 py-1.5
+           text-sm font-medium transition-colors disabled:opacity-50 disabled:pointer-events-none
+           border border-neutral-700 bg-neutral-800 hover:bg-neutral-700 text-neutral-100;
+  }
+  .btn-primary {
+    @apply border-blue-600 bg-blue-600 hover:bg-blue-500 text-white;
+  }
+  .btn-danger {
+    @apply border-red-700 bg-red-700 hover:bg-red-600 text-white;
+  }
+  .btn-ghost {
+    @apply border-transparent bg-transparent hover:bg-neutral-800 text-neutral-200;
+  }
+  .input {
+    @apply w-full rounded-md border border-neutral-700 bg-neutral-900 px-2.5 py-1.5
+           text-sm text-neutral-100 placeholder:text-neutral-500
+           focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+  }
+  .label {
+    @apply text-xs font-medium uppercase tracking-wide text-neutral-400;
+  }
+  .card {
+    @apply rounded-lg border border-neutral-800 bg-neutral-900;
+  }
+  .scroll-area {
+    @apply overflow-auto scrollbar-thin scrollbar-thumb-neutral-700 scrollbar-track-transparent;
+  }
+}

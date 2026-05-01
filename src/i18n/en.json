@@ -1,0 +1,154 @@
+{
+  "app": {
+    "title": "FoxFold Writer",
+    "tagline": "Structure-first long-form writing tool"
+  },
+  "nav": {
+    "setup": "Setup",
+    "write": "Write",
+    "settings": "Settings",
+    "language": "Language"
+  },
+  "setup": {
+    "rawInputLabel": "Raw material",
+    "rawInputPlaceholder": "Paste fragments, ideas, character sketches, scene notes...",
+    "actions": {
+      "title": "AI actions (independent toggles)",
+      "complete": "Complete / expand",
+      "completeDesc": "Add to an existing entry. Generates append / branch proposals.",
+      "rewrite": "Rewrite / clean wording",
+      "rewriteDesc": "Produce a merge proposal for the targeted entry; you decide whether to apply.",
+      "split": "Split into entries",
+      "splitDesc": "Cut raw material into multiple entries. Generates create proposals.",
+      "links": "Generate links only",
+      "linksDesc": "Don't change text — only suggest relationships between entries.",
+      "generate": "Generate proposals"
+    },
+    "targetLabel": "Target entry (used for complete / rewrite / conflict)",
+    "noTarget": "Not selected",
+    "tabs": {
+      "empty": "No entries open. Accept a proposal here, or open one from query.",
+      "newEntry": "+ New entry",
+      "save": "Save",
+      "delete": "Delete",
+      "close": "Close"
+    },
+    "fields": {
+      "title": "Title",
+      "type": "Type",
+      "body": "Body",
+      "tags": "Tags (comma separated)",
+      "status": "Status",
+      "notes": "Notes"
+    },
+    "proposals": {
+      "title": "Pending proposals",
+      "empty": "No pending proposals.",
+      "preview": "Preview",
+      "accept": "Accept",
+      "reject": "Reject",
+      "rationale": "AI rationale",
+      "before": "Before",
+      "after": "Proposed"
+    }
+  },
+  "write": {
+    "chaptersTitle": "Chapters / scenes",
+    "addChapter": "+ New chapter",
+    "addScene": "+ New scene",
+    "noNode": "Pick a chapter or scene on the left to start writing.",
+    "wordCount": "{{cjk}} CJK · {{words}} words",
+    "savedAt": "Saved at {{time}}",
+    "saving": "Saving...",
+    "rightPanel": {
+      "title": "State map",
+      "switchTo": "Switch map",
+      "material": "Material strength",
+      "work": "Whole work",
+      "chapter": "Chapter",
+      "relatedEntries": "Related entries",
+      "noRelated": "(No linked entries on this node)"
+    }
+  },
+  "query": {
+    "title": "Query",
+    "placeholder": "Type a question or keyword...",
+    "scope": "Scope",
+    "scopes": {
+      "all": "All",
+      "entries": "Entries",
+      "nodes": "Nodes",
+      "drafts": "Drafts"
+    },
+    "search": "Search",
+    "results": "Results",
+    "noResults": "No matches found.",
+    "selected": "{{n}} selected",
+    "actions": {
+      "open": "Open entry",
+      "pin": "Pin",
+      "unpin": "Unpin",
+      "addToContext": "Add to writing context",
+      "markIssue": "Mark as unresolved",
+      "summarize": "AI summarize selection"
+    },
+    "summaryTitle": "Summary",
+    "summaryRunning": "AI summarizing..."
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "UI language",
+    "ai": {
+      "title": "AI provider (OpenAI-compatible)",
+      "baseURL": "API Base URL",
+      "baseURLHint": "Default: https://api.openai.com/v1. OpenRouter: https://openrouter.ai/api/v1. Ollama: http://localhost:11434/v1",
+      "apiKey": "API Key",
+      "apiKeyHint": "Stored locally in IndexedDB, never uploaded. For Ollama leave blank or use 'ollama'.",
+      "model": "Model name",
+      "modelHint": "e.g. gpt-4o-mini, claude-3-5-sonnet-20241022 (via OpenRouter), llama3.1 (Ollama)"
+    },
+    "danger": "Danger zone",
+    "reseed": "Reload demo data (clears existing data)",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "status": {
+    "empty": "Empty",
+    "planned": "Planned",
+    "in_progress": "In progress",
+    "stable": "Stable",
+    "needs_attention": "Needs attention"
+  },
+  "entryType": {
+    "character": "Character",
+    "event": "Event",
+    "location": "Location",
+    "setting": "Setting/Rule",
+    "theme": "Theme",
+    "scene_fragment": "Scene fragment",
+    "unresolved_issue": "Unresolved issue"
+  },
+  "proposal": {
+    "kind": {
+      "append": "Append",
+      "merge": "Merge",
+      "branch": "Branch into new",
+      "conflict": "Mark conflict",
+      "create": "Create new"
+    }
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "error": "Error"
+  },
+  "errors": {
+    "noApiKey": "AI API key not set. Open Settings to configure.",
+    "aiFailed": "AI call failed: {{message}}",
+    "parseFailed": "Failed to parse AI response."
+  }
+}
